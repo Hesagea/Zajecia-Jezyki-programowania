@@ -24,8 +24,13 @@ public class MainMenu3 extends JFrame {
         });
         panel.add(zad1);
 
+        JButton zad2 = new JButton("Zadanie 2: Notatnik");
+        zad2.addActionListener(e ->{
+            new Zad3_2().setVisible(true);
+        });
+        panel.add(zad2);
+
         String[] nazwyZadan = {
-                "Zadanie 2: Notatnik",
                 "Zadanie 3: Lista zakupów",
                 "Zadanie 4: Konwerter jednostek",
                 "Zadanie 5: Quiz wiedzy ogólnej",
