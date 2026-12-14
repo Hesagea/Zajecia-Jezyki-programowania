@@ -16,7 +16,7 @@ public class MainMenu4 extends JFrame {
         JPanel panel = new JPanel();
         // setLayout to zarządca układu
         //GridLayout - tworzy siatkę równych komówek (wiersze, kolumny, odstępy poziomo, odstepy pionowo)
-        panel.setLayout(new GridLayout(8, 1,10,10)); // można też ten gridLayout wkleich do definicji panel i daćw nawias przy new JPanel(TUTAJ)
+        panel.setLayout(new GridLayout(6, 1,10,10)); // można też ten gridLayout wkleich do definicji panel i daćw nawias przy new JPanel(TUTAJ)
         //setBorder tworzy margines z każdej strony
         panel.setBorder((BorderFactory.createEmptyBorder(20,20,20,20)));
 
