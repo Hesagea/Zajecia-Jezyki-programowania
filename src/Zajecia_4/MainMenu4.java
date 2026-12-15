@@ -1,6 +1,7 @@
 package Zajecia_4;
 
 import Zajecia_4.Zad1.Zad4_1;
+import Zajecia_4.Zad2.Zad4_2;
 
 import javax.swing.*;
 import java.awt.*;
@@ -25,16 +26,15 @@ public class MainMenu4 extends JFrame {
             new Zad4_1().setVisible(true);
         });
         panel.add(zad1);
-/*
+
         JButton zad2 = new JButton("Zadanie 2: Interaktywne rysowanie i przesuwanie");
         zad2.addActionListener(e ->{
-            //new Zad4_2().setVisible(true);
+            new Zad4_2().setVisible(true);
         });
-        panel.add(zad2);*/
+        panel.add(zad2);
 
 
         String[] nazwyZadan = {
-                "Zadanie 2: Interaktywne rysowanie i przesuwanie",
                 "Zadanie 3: Prosta animacja bez użycia wątków",
                 "Zadanie 4: Interaktywne rysowanie z użyciem klawiatury",
                 "Zadanie 5: Obsługa rzadkich zdarzeń myszy",
