@@ -2,6 +2,7 @@ package Zajecia_4;
 
 import Zajecia_4.Zad1.Zad4_1;
 import Zajecia_4.Zad2.Zad4_2;
+import Zajecia_4.Zad3.Zad4_3;
 
 import javax.swing.*;
 import java.awt.*;
@@ -33,9 +34,14 @@ public class MainMenu4 extends JFrame {
         });
         panel.add(zad2);
 
+        JButton zad3 = new JButton("Zadanie 3: Prosta animacja bez użycia wątków");
+        zad3.addActionListener(e ->{
+            new Zad4_3().setVisible(true);
+        });
+        panel.add(zad3);
+
 
         String[] nazwyZadan = {
-                "Zadanie 3: Prosta animacja bez użycia wątków",
                 "Zadanie 4: Interaktywne rysowanie z użyciem klawiatury",
                 "Zadanie 5: Obsługa rzadkich zdarzeń myszy",
                 "Zadanie 6: Interaktywne rysowanie z użyciem rzadkich zdarzeń klawiatury",
